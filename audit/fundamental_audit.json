@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "rule": "通期会社予想OP前年比20%以上 AND EPS増加、または根拠付き例外承認。四半期実績は別審査。",
   "limitations": [
     "業績評価と追加開示の確認状況は別管理。未確認情報を推測で合格にしない。",
@@ -196,7 +196,7 @@
       "reason": "通期営業利益前年比20%以上かつEPS増加",
       "freshness": {
         "status": "superseded",
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-03",
         "evidence_checked_on": "2026-11-15",
         "reason": "新しい開示あり・業績再判定待ち"
       },
@@ -442,7 +442,7 @@
       "reason": "通期営業利益前年比20%以上かつEPS増加",
       "freshness": {
         "status": "superseded",
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-03",
         "evidence_checked_on": "2026-11-15",
         "reason": "新しい開示あり・業績再判定待ち"
       },
@@ -1355,7 +1355,7 @@
       "reason": "通常数値条件未達・上方修正等の例外を要確認",
       "freshness": {
         "status": "superseded",
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-03",
         "evidence_checked_on": "2026-11-15",
         "reason": "新しい開示あり・業績再判定待ち"
       },
@@ -1525,7 +1525,7 @@
       "reason": "四半期累計の数値評価・通期会社予想の確認待ち",
       "freshness": {
         "status": "superseded",
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-03",
         "evidence_checked_on": "2026-11-15",
         "reason": "新しい開示あり・業績再判定待ち"
       },
