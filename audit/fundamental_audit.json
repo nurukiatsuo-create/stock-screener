@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "as_of": "2026-12-30",
+  "as_of": "2027-01-01",
   "rule": "通期会社予想OP前年比20%以上 AND EPS増加、または根拠付き例外承認。四半期実績は別審査。",
   "limitations": [
     "業績評価と追加開示の確認状況は別管理。未確認情報を推測で合格にしない。",
@@ -8,13 +8,13 @@
     "TOPIX・NotebookLM選別受入れ・コード社名・価格出来高・流動性は候補統合で別判定。"
   ],
   "counts": {
-    "確認待ち": 107,
-    "業績条件合格": 3,
-    "例外審査": 2
+    "確認待ち": 110,
+    "業績条件合格": 1,
+    "例外審査": 1
   },
   "freshness_counts": {
-    "unknown": 108,
-    "superseded": 4
+    "unknown": 110,
+    "superseded": 2
   },
   "eligible_count": 0,
   "rows": [
@@ -196,7 +196,7 @@
       "reason": "通期営業利益前年比20%以上かつEPS増加",
       "freshness": {
         "status": "superseded",
-        "checked_on": "2026-12-30",
+        "checked_on": "2027-01-01",
         "evidence_checked_on": "2026-11-15",
         "reason": "新しい開示あり・業績再判定待ち"
       },
@@ -436,15 +436,12 @@
       "code": "3968",
       "name": "セグエグループ",
       "in_runtime_universe": null,
-      "status": "業績条件合格",
-      "assessment": "pass",
+      "status": "確認待ち",
+      "assessment": "unknown",
       "eligible": false,
-      "reason": "通期営業利益前年比20%以上かつEPS増加",
+      "reason": "対象決算期が終了・最新の通期資料を要確認",
       "freshness": {
-        "status": "superseded",
-        "checked_on": "2026-12-30",
-        "evidence_checked_on": "2026-11-15",
-        "reason": "新しい開示あり・業績再判定待ち"
+        "status": "unknown"
       },
       "evidence": {
         "code": "3968",
@@ -468,11 +465,7 @@
         "source_sha256": "4f94d97f48cc95ac58ea5fa64ffa150dc6ac95fb7111dd19f41dd85ad663f9ee",
         "reporting_scope": "consolidated",
         "comparison_note": "同一修正資料が示す前期実績EPSを使用。分割・併合等の独自推定補完は行っていない。"
-      },
-      "evidence_key": "7e01af5aa99ce9bb641340d0f3561bd9a3a90c03d6f751ed138637c95f86be63",
-      "operating_profit_growth_pct": 64.5092,
-      "eps_growth_pct": 45.6626,
-      "numerical_status": "数値条件合格"
+      }
     },
     {
       "code": "155A",
@@ -766,15 +759,12 @@
       "code": "6871",
       "name": "日本マイクロニクス",
       "in_runtime_universe": null,
-      "status": "業績条件合格",
-      "assessment": "pass",
+      "status": "確認待ち",
+      "assessment": "unknown",
       "eligible": false,
-      "reason": "通期営業利益前年比20%以上かつEPS増加",
+      "reason": "対象決算期が終了・最新の通期資料を要確認",
       "freshness": {
-        "status": "unknown",
-        "checked_on": "2026-11-15",
-        "evidence_checked_on": "2026-11-15",
-        "reason": "追加開示の更新確認待ち"
+        "status": "unknown"
       },
       "evidence": {
         "code": "6871",
@@ -799,11 +789,7 @@
         "reporting_scope": "consolidated",
         "comparison_note": "両期12か月・同一修正資料の前期実績EPS。株式分割等の独自補完なし。",
         "alternate_source_url": "https://tdnet-pdf.kabutan.jp/20261112/140120261112575253.pdf"
-      },
-      "evidence_key": "c5feb00b454e8bb52354564f79cb0378397382cb8247bb30ea080bd0272c443c",
-      "operating_profit_growth_pct": 118.2324,
-      "eps_growth_pct": 121.9048,
-      "numerical_status": "数値条件合格"
+      }
     },
     {
       "code": "7826",
@@ -1349,15 +1335,12 @@
       "code": "5589",
       "name": "オートサーバー",
       "in_runtime_universe": null,
-      "status": "例外審査",
-      "assessment": "review",
+      "status": "確認待ち",
+      "assessment": "unknown",
       "eligible": false,
-      "reason": "通常数値条件未達・上方修正等の例外を要確認",
+      "reason": "対象決算期が終了・最新の通期資料を要確認",
       "freshness": {
-        "status": "superseded",
-        "checked_on": "2026-12-30",
-        "evidence_checked_on": "2026-11-15",
-        "reason": "新しい開示あり・業績再判定待ち"
+        "status": "unknown"
       },
       "evidence": {
         "code": "5589",
@@ -1381,11 +1364,7 @@
         "source_sha256": "882fa91a4bfcfca0baf7eb3c54e7bbb603b1f52867890edbfddbf4dc0c3bea4a",
         "reporting_scope": "non_consolidated",
         "comparison_note": "両期12か月・同一修正資料の前期実績EPS。のれん償却除外後の参考指標を通常利益に代用しない。"
-      },
-      "evidence_key": "979450893c4f67efc4fecd9e10ec5696cdd10539cf27a950afb87e775d34f453",
-      "operating_profit_growth_pct": 9.2282,
-      "eps_growth_pct": 9.0635,
-      "numerical_status": "数値条件不合格"
+      }
     },
     {
       "code": "4479",
@@ -1525,7 +1504,7 @@
       "reason": "四半期累計の数値評価・通期会社予想の確認待ち",
       "freshness": {
         "status": "superseded",
-        "checked_on": "2026-12-30",
+        "checked_on": "2027-01-01",
         "evidence_checked_on": "2026-11-15",
         "reason": "新しい開示あり・業績再判定待ち"
       },
